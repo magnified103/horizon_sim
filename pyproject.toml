@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "horizon-sim"
+version = "0.0.1"
+description = "Automated tool for universe simulation"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "scipy",
+    "skyfield"
+]
+
+#[project.urls]
+#Homepage = "https://github.com/magnified103/bio-autorun"
+#Issues = "https://github.com/magnified103/bio-autorun/issues"
+
+#[project.scripts]
+#autorun_iqtree = "bio_autorun.scripts.iqtree:main"
+#slurm_iqtree = "bio_autorun.scripts.iqtree_slurm:main"
+#slurm_set_limit = "bio_autorun.scripts.iqtree_slurm:set_limit"
+#parse_model_finder = "bio_autorun.scripts.parse_model_finder:main"
+#parse_score_runtime = "bio_autorun.scripts.parse_score_runtime:main"
